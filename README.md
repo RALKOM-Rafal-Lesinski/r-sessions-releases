@@ -1,6 +1,6 @@
 # R-Sessions releases
 
-R-Sessions is a remote session manager for administrators and IT teams: SSH, SFTP, serial, Telnet and VNC in one window, with an encrypted vault for your hosts, identities and keys. It runs on Windows and Linux and does not send any data about you anywhere.
+R-Sessions is a remote session manager for administrators and IT teams: SSH, SFTP, serial, Telnet, VNC and web panels in one window, with an encrypted vault for your hosts, identities and keys. With Pro, your computers can stay in sync through a folder you already sync (OneDrive, Dropbox, Syncthing or a network share), always encrypted. It runs on Windows and Linux and does not send any data about you anywhere.
 
 This repository only hosts the installers. The source code is not here.
 
@@ -20,7 +20,7 @@ Installed copies check for updates once a day and can install them from Settings
 
 ## User guide
 
-The full user guide (42 pages, PDF, version 1.1) covers every part of the app, with short explanations of terms such as tunnels and jump hosts:
+The full user guide (PDF, version 1.2) covers every part of the app, with short explanations of terms such as tunnels and jump hosts:
 
 - [R-Sessions user guide (English)](docs/R-Sessions-user-guide-EN.pdf)
 - [Instrukcja obsługi R-Sessions (polski)](docs/R-Sessions-instrukcja-PL.pdf)
