@@ -20,7 +20,7 @@ Installed copies check for updates once a day and can install them from Settings
 
 ## User guide
 
-The full user guide (PDF, version 1.3) covers every part of the app, including the AI assistant, with short explanations of terms such as tunnels and jump hosts:
+The full user guide (PDF, version 1.4) covers every part of the app, including the AI assistant and its recent chats, with short explanations of terms such as tunnels and jump hosts:
 
 - [R-Sessions user guide (English)](docs/R-Sessions-user-guide-EN.pdf)
 - [Instrukcja obsługi R-Sessions (polski)](docs/R-Sessions-instrukcja-PL.pdf)
